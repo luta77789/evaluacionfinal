@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nombre de la app -->
+    <string name="app_name">evaluacion</string>
+
+    <!-- MainActivity -->
+    <string name="foto_de_perfil">Foto de perfil</string>
+    <string name="nombre">Claudio</string>
+    <string name="rol">Android Developer</string>
+    <string name="bio">Breve descripción de mi perfil</string>
+    <string name="btn_contacto">Contacto</string>
+
+    <!-- ContactActivity -->
+    <string name="btn_linkedin">LinkedIn</string>
+    <string name="btn_llamar">Llamar</string>
+    <string name="btn_email">Enviar Email</string>
+    <string name="btn_whatsapp">WhatsApp</string>
+
+</resources>
+
+
+
+
